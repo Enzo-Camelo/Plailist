@@ -1,0 +1,8 @@
+requests
+fastapi
+uvicorn
+python-dotenv
+python-multipart
+authlib
+sqlalchemy
+google-genai
