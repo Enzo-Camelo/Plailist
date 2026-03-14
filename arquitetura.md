@@ -1,6 +1,6 @@
 ## Arquitetura do Projeto
 
-```json
+```text
 Plailist/
 │── backend/
 │   │── app/
